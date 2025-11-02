@@ -1,0 +1,14 @@
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.AssemblyInfoInputs.cache
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.AssemblyInfo.cs
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.csproj.CoreCompileInputs.cache
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\bin\Debug\net8.0\AbsTask.exe
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\bin\Debug\net8.0\AbsTask.deps.json
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\bin\Debug\net8.0\AbsTask.runtimeconfig.json
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\bin\Debug\net8.0\AbsTask.dll
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\bin\Debug\net8.0\AbsTask.pdb
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.dll
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\refint\AbsTask.dll
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.pdb
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\AbsTask.genruntimeconfig.cache
+C:\Users\vivex\Desktop\UniTaskİnt\AbsTask\AbsTask\obj\Debug\net8.0\ref\AbsTask.dll

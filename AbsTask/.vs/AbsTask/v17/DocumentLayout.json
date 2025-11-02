@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|c:\\users\\vivex\\desktop\\unitask\u0130nt\\abstask\\abstask\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2659C1AD-9CE2-4241-9FCF-69B3F9418116}|AbsTask\\AbsTask.csproj|solutionrelative:abstask\\iperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Group.cs",
+              "RelativeDocumentMoniker": "AbsTask\\Group.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Group.cs",
+              "RelativeToolTip": "AbsTask\\Group.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:24:23.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Student.cs",
+              "RelativeDocumentMoniker": "AbsTask\\Student.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Student.cs",
+              "RelativeToolTip": "AbsTask\\Student.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:21:33.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Account.cs",
+              "RelativeDocumentMoniker": "AbsTask\\Account.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Account.cs",
+              "RelativeToolTip": "AbsTask\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:54:30.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\User.cs",
+              "RelativeDocumentMoniker": "AbsTask\\User.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\User.cs",
+              "RelativeToolTip": "AbsTask\\User.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:11:12.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPerson.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\IPerson.cs",
+              "RelativeDocumentMoniker": "AbsTask\\IPerson.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\IPerson.cs",
+              "RelativeToolTip": "AbsTask\\IPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:10:52.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Program.cs",
+              "RelativeDocumentMoniker": "AbsTask\\Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\UniTask\u0130nt\\AbsTask\\AbsTask\\Program.cs",
+              "RelativeToolTip": "AbsTask\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:52:38.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
